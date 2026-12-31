@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "roshi-google-tasks-mcp": {
+      "command": "python",
+      "args": ["bootstrap_mcp.py"],
+      "env": {}
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "roshi-google-tasks-mcp",
+  "displayName": "Roshi's Google Tasks MCP",
+  "version": "0.1.0",
+  "description": "100% local-first multi-account Google Tasks API v1 MCP — DPAPI/PBKDF2 encrypted OAuth 2.0 PKCE, non-destructive SHA-256 SQLite FTS5 vault, full TaskList/Task/Subtask/Due-Date/Note/Completion/Reminder CRUD with dry-run guardrails, Google Calendar overdue/today sidecar, CLI, and Studio dashboard.",
+  "author": {
+    "name": "RIAEvangelist (Roshi)",
+    "url": "https://github.com/RIAEvangelist"
+  },
+  "homepage": "https://riaevangelist.github.io/roshi-google-tasks-mcp/",
+  "repository": "https://github.com/RIAEvangelist/roshi-google-tasks-mcp",
+  "logo": "assets/logo.png",
+  "daemon": {
+    "port": 8827,
+    "hostname": "roshi.tasks.local",
+    "health_path": "/api/v1/health",
+    "args": [
+      "-m",
+      "gtasks_mcp.cli",
+      "hosting",
+      "serve",
+      "--port",
+      "8827"
+    ]
+  },
+  "suggestedPrompts": [
+    "Show my overdue and due-today Google Tasks alongside open Google Calendar focus slots",
+    "Sync all connected Google Tasks accounts into my local SQLite FTS5 vault",
+    "Preview creating a new task with two subtasks and a due date for Friday",
+    "Search across all my Google Tasks lists and notes for quarterly review items",
+    "Open Roshi's Google Tasks Studio at https://roshi.tasks.local/"
+  ]
+}

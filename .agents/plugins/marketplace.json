@@ -1,0 +1,10 @@
+{
+  "name": "roshi-google-tasks-mcp-local",
+  "plugins": [
+    {
+      "name": "roshi-google-tasks-mcp",
+      "source": "./",
+      "description": "100% local-first multi-account Google Tasks API v1 MCP with encrypted OAuth 2.0 PKCE, SHA-256 SQLite FTS5 vault, subtasks, dry-run safety guardrails, Google Calendar overdue/today sidecar, CLI, and Studio dashboard."
+    }
+  ]
+}

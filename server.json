@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.RIAEvangelist/roshi-google-tasks-mcp",
+  "description": "100% local-first multi-account Google Tasks API v1 MCP — DPAPI/PBKDF2 encrypted OAuth 2.0 PKCE, SHA-256 SQLite FTS5 vault, subtask hierarchy, due dates & reminders, dry-run safety guardrails, Google Calendar overdue/today sidecar, CLI, and Studio dashboard.",
+  "repository": {
+    "url": "https://github.com/RIAEvangelist/roshi-google-tasks-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "roshi-google-tasks-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

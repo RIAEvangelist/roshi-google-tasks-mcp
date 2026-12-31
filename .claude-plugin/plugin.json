@@ -1,0 +1,13 @@
+{
+  "name": "roshi-google-tasks-mcp",
+  "version": "0.1.0",
+  "description": "100% local-first multi-account Google Tasks API v1 MCP with DPAPI/PBKDF2 encrypted OAuth 2.0 PKCE, SHA-256 SQLite FTS5 vault, subtasks, dry-run safety guardrails, Google Calendar overdue/today sidecar, CLI, and Studio dashboard.",
+  "author": {
+    "name": "RIAEvangelist (Roshi)",
+    "url": "https://github.com/RIAEvangelist"
+  },
+  "homepage": "https://riaevangelist.github.io/roshi-google-tasks-mcp/",
+  "repository": "https://github.com/RIAEvangelist/roshi-google-tasks-mcp",
+  "license": "MIT",
+  "mcpServers": "./.claude-plugin/mcp.json"
+}

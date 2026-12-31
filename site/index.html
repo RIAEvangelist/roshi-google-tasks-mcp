@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Roshi's Google Tasks MCP — 100% Local-First Multi-Account Google Tasks</title>
+<link rel="icon" type="image/png" href="assets/logo.png" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<nav class="nav">
+  <a class="nav-brand" href="index.html"><img src="assets/logo.png" alt="Logo" /> Roshi's Google Tasks MCP</a>
+  <div class="nav-links">
+    <a class="active" href="index.html">Overview</a>
+    <a href="tools.html">Tools &amp; CLI</a>
+    <a href="workflows.html">Calendar Sidecar</a>
+    <a href="privacy.html">Privacy &amp; Security</a>
+    <a href="https://github.com/RIAEvangelist/roshi-google-tasks-mcp">GitHub Repo</a>
+  </div>
+</nav>
+<main class="container">
+  <section class="hero">
+    <img src="assets/roshi-google-tasks-mcp-header.png" alt="Roshi's Google Tasks MCP Sanctuary" />
+    <div class="hero-body">
+      <h1>Roshi's Google Tasks MCP</h1>
+      <p>100% local-first multi-account Google Tasks API v1 MCP server, SHA-256 SQLite FTS5 vault, subtask tree manager, dry-run safety guardrails, Google Calendar due-date sidecar, CLI, and Studio dashboard at <code>https://roshi.tasks.local/</code>.</p>
+      <p>Built first-class for <strong>Hermes</strong>, <strong>OpenClaw</strong>, <strong>goose</strong>, <strong>Cline</strong>, <strong>Continue</strong>, <strong>VS Code</strong>, <strong>Antigravity</strong>, <strong>Codex</strong>, and <strong>Claude Code</strong>.</p>
+    </div>
+  </section>
+
+  <div class="notice">
+    <strong>Local-First Software:</strong> Roshi's Google Tasks MCP runs strictly on your own machine, device, or private server — never a hosted SaaS. All OAuth credentials and SQLite vaults remain under your OS-native <code>TWiN/Roshi-MCP/tasks/</code> directory.
+  </div>
+
+  <section class="grid">
+    <a class="card" href="tools.html"><h3>22 MCP Tools + Full CLI</h3><p>Multi-account OAuth 2.0 PKCE, TaskList/Task/Subtask/Due-Date/Reminder CRUD, FTS5 search, and SHA-256 exports.</p></a>
+    <a class="card" href="workflows.html"><h3>Google Calendar Sidecar</h3><p>Pair overdue and due-today tasks with Google Calendar events and conflict-free dry-run focus blocks.</p></a>
+    <a class="card" href="privacy.html"><h3>Zero-PII &amp; Dry-Run Safety</h3><p>DPAPI/PBKDF2 secret encryption, CLI-lockable privacy policy, non-destructive edit history, and dry-run defaults.</p></a>
+    <a class="card" href="https://github.com/RIAEvangelist/roshi-google-tasks-mcp"><h3>Open Source &amp; Registries</h3><p>Available on GitHub, PyPI, Official MCP Registry, and Glama Directory under the MIT License.</p></a>
+  </section>
+
+  <section class="card">
+    <h2>Quick Start</h2>
+    <pre>git clone https://github.com/RIAEvangelist/roshi-google-tasks-mcp.git
+cd roshi-google-tasks-mcp
+pip install -e .
+roshi-tasks-cli oauth setup --client-json /path/to/google_desktop_client.json
+roshi-tasks-cli oauth connect --login-hint you@example.com --calendar-readonly --set-default
+roshi-tasks-cli sync --all
+roshi-tasks-cli hosting open-dashboard</pre>
+  </section>
+</main>
+<footer class="footer">
+  Roshi's Google Tasks MCP · MIT License · <a href="https://github.com/RIAEvangelist/roshi-google-tasks-mcp">GitHub</a> · <a href="https://pypi.org/project/roshi-google-tasks-mcp/">PyPI</a> · <a href="https://glama.ai/mcp/servers/@RIAEvangelist/roshi-google-tasks-mcp">Glama</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Privacy &amp; Security — Roshi's Google Tasks MCP</title>
+<link rel="icon" type="image/png" href="assets/logo.png" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<nav class="nav">
+  <a class="nav-brand" href="index.html"><img src="assets/logo.png" alt="Logo" /> Roshi's Google Tasks MCP</a>
+  <div class="nav-links">
+    <a href="index.html">Overview</a>
+    <a href="tools.html">Tools &amp; CLI</a>
+    <a href="workflows.html">Calendar Sidecar</a>
+    <a class="active" href="privacy.html">Privacy &amp; Security</a>
+    <a href="https://github.com/RIAEvangelist/roshi-google-tasks-mcp">GitHub Repo</a>
+  </div>
+</nav>
+<main class="container">
+  <section class="card" style="margin-bottom:18px">
+    <h2>Cryptographic Secret Isolation</h2>
+    <p>OAuth client secrets, access tokens, and refresh tokens are never stored in plaintext or echoed in tool/CLI output. On Windows, secrets are protected with native DPAPI (<code>CryptProtectData</code>); on macOS and Linux, they use PBKDF2-HMAC-SHA256 + authenticated stream encryption with owner-only <code>0600</code> permissions.</p>
+  </section>
+  <section class="card" style="margin-bottom:18px">
+    <h2>Dry-Run First &amp; Non-Destructive Chain-of-Custody</h2>
+    <p>Every write mutation defaults strictly to <code>dry_run=True</code>. The local SQLite vault records SHA-256 hashes, preserves <code>original_title</code>, <code>original_notes</code>, and <code>edit_history</code> on remote edits, and marks remote deletions with <code>deleted_remotely_at</code> without erasing historical records.</p>
+  </section>
+  <section class="card">
+    <h2>CLI-Lockable Privacy Policy &amp; Local-Only Hosting</h2>
+    <p>Block sensitive accounts or task lists and lock the policy via <code>roshi-tasks-cli privacy lock &lt;passphrase&gt;</code> so AI tools cannot weaken it. Studio hosting defaults strictly to <code>127.0.0.1</code> (<code>local_only</code>) with opt-in Bearer + <code>HttpOnly</code> cookie Intranet (LAN) pairing.</p>
+  </section>
+</main>
+<footer class="footer">
+  <a href="index.html">Overview</a> · <a href="tools.html">Tools &amp; CLI</a> · <a href="https://github.com/RIAEvangelist/roshi-google-tasks-mcp">GitHub Repository</a>
+</footer>
+</body>
+</html>

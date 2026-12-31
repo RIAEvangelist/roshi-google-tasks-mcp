@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "roshi-google-tasks-mcp": {
+      "command": "python",
+      "args": ["bootstrap_mcp.py"],
+      "env": {}
+    }
+  },
+  "roshi_ecosystem": {
+    "canonical_url": "https://roshi.tasks.local/",
+    "port": 8827,
+    "auto_start": false,
+    "exposure": "local_only",
+    "storage_subdir": "tasks"
+  }
+}
