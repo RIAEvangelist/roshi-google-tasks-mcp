@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Tools &amp; CLI — Roshi's Google Tasks MCP</title>
+<link rel="icon" type="image/png" href="assets/logo.png" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<nav class="nav">
+  <a class="nav-brand" href="index.html"><img src="assets/logo.png" alt="Logo" /> Roshi's Google Tasks MCP</a>
+  <div class="nav-links">
+    <a href="index.html">Overview</a>
+    <a class="active" href="tools.html">Tools &amp; CLI</a>
+    <a href="workflows.html">Calendar Sidecar</a>
+    <a href="privacy.html">Privacy &amp; Security</a>
+    <a href="https://github.com/RIAEvangelist/roshi-google-tasks-mcp">GitHub Repo</a>
+  </div>
+</nav>
+<main class="container">
+  <section class="card">
+    <h2>MCP Tool Reference</h2>
+    <table>
+      <thead><tr><th>Tool</th><th>Purpose</th><th>Safety</th></tr></thead>
+      <tbody>
+        <tr><td><code>tasks_doctor</code></td><td>Diagnostics: OAuth client, accounts, vault stats, privacy lock, ecosystem</td><td>Read-only</td></tr>
+        <tr><td><code>setup_oauth</code> / <code>connect_account</code></td><td>Encrypted OAuth 2.0 client setup &amp; multi-account PKCE loopback login</td><td>DPAPI / PBKDF2</td></tr>
+        <tr><td><code>list_accounts</code> / <code>manage_accounts</code></td><td>Switch defaults, rename labels, add local offline profiles, remove accounts</td><td><code>remove</code> dry-run</td></tr>
+        <tr><td><code>sync_tasks</code></td><td>Sync one or all connected Google accounts into SHA-256 SQLite FTS5 vault</td><td>Non-destructive</td></tr>
+        <tr><td><code>list_tasklists</code> / <code>manage_tasklist</code></td><td>Read, create, rename, or delete Google Task Lists</td><td><code>dry_run=True</code></td></tr>
+        <tr><td><code>list_tasks</code> / <code>get_task</code> / <code>search_tasks</code></td><td>Subtask trees, due buckets, edit history, and FTS5 full-text search</td><td>Read-only</td></tr>
+        <tr><td><code>create_task</code> / <code>update_task</code> / <code>complete_task</code> / <code>move_task</code> / <code>delete_task</code> / <code>clear_completed</code></td><td>Complete task, subtask, note, due-date, and reminder CRUD</td><td><code>dry_run=True</code></td></tr>
+        <tr><td><code>calendar_due_sidecar</code></td><td>Overdue &amp; today's tasks merged with Google Calendar conflict-free slots</td><td>Read-only / dry-run</td></tr>
+        <tr><td><code>export_tasks</code></td><td>SHA-256 verified JSON, Markdown, or CSV export bundle</td><td>Local export</td></tr>
+        <tr><td><code>manage_privacy_policy</code> / <code>manage_hosting</code> / <code>open_dashboard</code></td><td>Privacy lock inspection, Local-Only / LAN QR hosting, chromeless Studio app</td><td>Loopback default</td></tr>
+      </tbody>
+    </table>
+  </section>
+</main>
+<footer class="footer">
+  <a href="index.html">Overview</a> · <a href="workflows.html">Calendar Sidecar</a> · <a href="https://github.com/RIAEvangelist/roshi-google-tasks-mcp">GitHub Repository</a>
+</footer>
+</body>
+</html>
