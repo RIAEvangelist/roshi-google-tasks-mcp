@@ -17,11 +17,11 @@ from .setup_window import find_app_mode_browser
 APP_NAME = "Roshi's Google Tasks Studio"
 APP_SHORT_NAME = "Roshi Tasks"
 APP_DESCRIPTION = (
-    "100% Local-First Multi-Account Google Tasks Studio — SQLite FTS5 Vault, Subtask Trees, "
+    "100% Local-First Multi-Account Google Tasks Studio - SQLite FTS5 Vault, Subtask Trees, "
     "Due Dates & Reminders, Dry-Run Safety Guardrails, and Google Calendar Overdue/Today Sidecar."
 )
 
-SERVICE_WORKER_JS = """/* Roshi's Google Tasks MCP — Local PWA Service Worker */
+SERVICE_WORKER_JS = """/* Roshi's Google Tasks MCP - Local PWA Service Worker */
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (event) => event.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', (event) => {

@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "roshi-google-tasks-mcp"
 version = "0.1.0"
-description = "Roshi's Google Tasks MCP — 100% local-first multi-account Google Tasks API v1 MCP with DPAPI/PBKDF2 encrypted OAuth 2.0 PKCE, non-destructive SHA-256 SQLite FTS5 vault, subtasks, due dates & reminders, strict dry-run safety guardrails, Google Calendar overdue/today sidecar, CLI, and Studio dashboard."
+description = "Roshi's Google Tasks MCP - 100% local-first multi-account Google Tasks API v1 MCP with DPAPI/PBKDF2 encrypted OAuth 2.0 PKCE, non-destructive SHA-256 SQLite FTS5 vault, subtasks, due dates & reminders, strict dry-run safety guardrails, Google Calendar overdue/today sidecar, CLI, and Studio dashboard."
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]

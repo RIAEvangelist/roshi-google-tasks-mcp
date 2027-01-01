@@ -1,6 +1,6 @@
 """Zero-dependency Offline QR Code SVG Encoder & Intranet (LAN) Phone-Pairing Auth Helpers.
 
-100% Python stdlib — zero internet access, zero third-party packages, zero query-string
+100% Python stdlib - zero internet access, zero third-party packages, zero query-string
 token leakage:
   1. Pure-Python ISO/IEC 18004 QR Code generator (Byte mode, Versions 1–10, ECC Level M)
      producing crisp vector `<svg>` graphics that scan cleanly on iOS & Android cameras.
@@ -678,7 +678,7 @@ def render_lan_signin_gate_html(service_name: str, *, canonical_hostname: str = 
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>{safe_name} — Intranet Sign-In</title>
+<title>{safe_name} - Intranet Sign-In</title>
 <style>
   :root {{ color-scheme: dark; }}
   * {{ box-sizing: border-box; }}
@@ -725,7 +725,7 @@ def render_lan_signin_gate_html(service_name: str, *, canonical_hostname: str = 
       <button type="submit" id="submit-btn">Sign In on This Device</button>
     </form>
     <div class="err" id="err-box"></div>
-    <div class="note">Sets a secure HttpOnly session cookie on this device — no token stays in the URL bar.{f" ({safe_host})" if safe_host else ""}</div>
+    <div class="note">Sets a secure HttpOnly session cookie on this device - no token stays in the URL bar.{f" ({safe_host})" if safe_host else ""}</div>
     <div class="note" style="margin-top:10px;padding-top:10px;border-top:1px solid rgba(255,255,255,0.08);">
       Want trusted HTTPS padlock &amp; Installable App (PWA)? <a id="trust-link" href="/trust" style="color:#d4a853;font-weight:600;">Install Local CA Certificate</a>
     </div>

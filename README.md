@@ -36,14 +36,14 @@
   <a href="https://glama.ai/mcp/servers/@RIAEvangelist/roshi-google-tasks-mcp">Glama Directory</a>
 </p>
 
-> **100% Local-First Notice:** This MCP server is designed to be **installed and run locally on your own machine, device, or private server** — never a third-party cloud SaaS. Your Google OAuth tokens (encrypted via Windows DPAPI or PBKDF2-HMAC-SHA256), task lists, notes, and SQLite FTS5 vault stay strictly on hardware you control. Optional Intranet (LAN) access is strictly opt-in and protected by Bearer + `HttpOnly` cookie authentication.
+> **100% Local-First Notice:** This MCP server is designed to be **installed and run locally on your own machine, device, or private server** - never a third-party cloud SaaS. Your Google OAuth tokens (encrypted via Windows DPAPI or PBKDF2-HMAC-SHA256), task lists, notes, and SQLite FTS5 vault stay strictly on hardware you control. Optional Intranet (LAN) access is strictly opt-in and protected by Bearer + `HttpOnly` cookie authentication.
 
 ---
 
 ## Key Capabilities
 
 - **Multi-Account Google Tasks API v1 OAuth 2.0 (PKCE):** Connect and sync multiple Google accounts simultaneously with automatic token refresh, `ROSHI_ACCOUNT` / `AGY_ACCOUNT` overrides, and zero plaintext secrets on disk.
-- **Non-Destructive SHA-256 SQLite FTS5 Vault:** Full-text instant search across all connected accounts, lists, notes, due dates, and reminders — preserving `original_title`, `original_notes`, `edit_history`, and `deleted_remotely_at` chain-of-custody.
+- **Non-Destructive SHA-256 SQLite FTS5 Vault:** Full-text instant search across all connected accounts, lists, notes, due dates, and reminders - preserving `original_title`, `original_notes`, `edit_history`, and `deleted_remotely_at` chain-of-custody.
 - **Complete Task, Subtask & Reminder CRUD with Dry-Run Guardrails:** Every mutating tool (`create_task`, `update_task`, `complete_task`, `move_task`, `delete_task`, `clear_completed`, `manage_tasklist`) defaults strictly to `dry_run=True` preview before any write executes.
 - **Google Calendar Due-Date Sidecar:** Surfaces **overdue** and **due-today** tasks alongside your Google Calendar schedule (`gcalendar` CLI or read-only Calendar API v3) and proposes conflict-free, strictly dry-run focus blocks inside your working hours.
 - **Zero-Node Studio Dashboard (`https://roshi.tasks.local/`):** Resizable & collapsible left/right rails, Theater (`T`) and Immersive Fullscreen (`F`) modes, animated Zen Mokugyo loader, PWA install modal, and offline SVG QR Intranet sharing.
@@ -100,4 +100,4 @@ pytest -q
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT - see [LICENSE](LICENSE).

@@ -5,7 +5,7 @@ description: 100% local-first multi-account Google Tasks API v1 MCP, SQLite FTS5
 
 # Roshi's Google Tasks MCP
 
-A 100% local-first, zero-PII multi-account Google Tasks API v1 MCP server (`https://roshi.tasks.local/`, port `8827`, `auto_start=False`), standalone CLI (`roshi-tasks-cli`), and Zero-Node Studio Dashboard. Works seamlessly across **Hermes**, **OpenClaw**, **goose**, **Cline**, **Continue**, **VS Code**, **Antigravity**, **Codex**, and **Claude Code**.
+A 100% local-first, zero-PII multi-account Google Tasks API v1 MCP server (`https://roshi.tasks.local/`, port `8828`, `auto_start=False`), standalone CLI (`roshi-tasks-cli`), and Zero-Node Studio Dashboard. Works seamlessly across **Hermes**, **OpenClaw**, **goose**, **Cline**, **Continue**, **VS Code**, **Antigravity**, **Codex**, and **Claude Code**.
 
 ## 1. Quick Orientation & Multi-Account OAuth Setup
 

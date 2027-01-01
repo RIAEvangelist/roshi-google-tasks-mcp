@@ -1,7 +1,7 @@
 """FastMCP server for Roshi's Google Tasks MCP (`roshi-google-tasks-mcp`).
 
 100% local-first multi-account Google Tasks API v1 MCP server (`https://roshi.tasks.local/`,
-port 8827, `auto_start=False`, Zero-PII-in-code, SQLite FTS5 vault under OS-native
+port 8828, `auto_start=False`, Zero-PII-in-code, SQLite FTS5 vault under OS-native
 `TWiN/Roshi-MCP/tasks/`, strict `dry_run=True` guardrails, and Google Calendar due-date sidecar).
 """
 

@@ -8,7 +8,7 @@
   },
   "roshi_ecosystem": {
     "canonical_url": "https://roshi.tasks.local/",
-    "port": 8827,
+    "port": 8828,
     "auto_start": false,
     "exposure": "local_only",
     "storage_subdir": "tasks"

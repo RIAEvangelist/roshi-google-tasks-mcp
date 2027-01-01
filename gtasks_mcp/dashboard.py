@@ -1,6 +1,6 @@
 """Zero-Node local Studio Dashboard & REST API for Roshi's Google Tasks MCP.
 
-Serves `https://roshi.tasks.local/` (default port 8827, local-only by default, opt-in
+Serves `https://roshi.tasks.local/` (default port 8828, local-only by default, opt-in
 Intranet LAN sharing via `lan_share.py` with offline SVG QR + `#pair=<token>` HMAC cookie).
 
 Implements full Roshi Studio UX standards:
@@ -408,7 +408,7 @@ roshi-tasks-cli sync --all</pre>
     <!-- HOSTING & LAN QR -->
     <section id="tab-hosting" class="tab">
       <div class="panel">
-        <h3>Hosting Mode — Local-Only Default &amp; Opt-In Intranet (LAN) Sharing</h3>
+        <h3>Hosting Mode - Local-Only Default &amp; Opt-In Intranet (LAN) Sharing</h3>
         <div id="hostingDetails" class="task-sub" style="margin-bottom:10px"></div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px">
           <button class="btn primary" id="btnToggleIntranet" onclick="toggleIntranet()">Enable Intranet (LAN)</button>
@@ -623,7 +623,7 @@ async function loadDoctor() {
   const oc = d.oauth_client || {};
   document.getElementById('oauthClientBadge').innerHTML = oc.configured
     ? `<span class="tag ok">OAuth Client Configured (${esc(oc.client_id_preview)} · ${esc(oc.crypto_backend)})</span>`
-    : `<span class="tag warn">OAuth Client Not Configured Yet — use CLI or add a Local Offline Profile below</span>`;
+    : `<span class="tag warn">OAuth Client Not Configured Yet - use CLI or add a Local Offline Profile below</span>`;
 
   const accList = document.getElementById('accountsList');
   accList.innerHTML = (d.accounts || []).length ? d.accounts.map(a => `
@@ -658,7 +658,7 @@ function renderTaskRow(t, isSub) {
     <div class="task-row ${isSub ? 'subtask' : ''}" onclick='inspectTask(${JSON.stringify(t).replace(/'/g, "&#39;")})'>
       <div>
         <div class="task-title ${done ? 'done' : ''}">${done ? '☑' : '☐'} ${esc(t.title)}</div>
-        <div class="task-sub">${esc(t.tasklist_title)} · ${esc(t.account_id)}${t.notes ? ' — ' + esc(t.notes.slice(0, 120)) : ''}</div>
+        <div class="task-sub">${esc(t.tasklist_title)} · ${esc(t.account_id)}${t.notes ? ' - ' + esc(t.notes.slice(0, 120)) : ''}</div>
       </div>
       <div class="tags">${bucketTag}${remTag}<span class="tag">${done ? 'Done' : 'Open'}</span></div>
     </div>`;
@@ -793,7 +793,7 @@ async function loadSidecar() {
   const focusItems = [...(d.overdue_tasks || []), ...(d.today_tasks || [])];
   document.getElementById('overviewFocusList').innerHTML = focusItems.length
     ? focusItems.map(t => renderTaskRow(t, false)).join('')
-    : '<div class="task-sub">All clear — no overdue or due-today tasks!</div>';
+    : '<div class="task-sub">All clear - no overdue or due-today tasks!</div>';
 
   document.getElementById('sidecarProposals').innerHTML = (d.proposed_focus_blocks || []).length
     ? d.proposed_focus_blocks.map(p => `

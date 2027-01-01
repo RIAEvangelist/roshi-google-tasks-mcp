@@ -2,7 +2,7 @@
   "name": "roshi-google-tasks-mcp",
   "displayName": "Roshi's Google Tasks MCP",
   "version": "0.1.0",
-  "description": "100% local-first multi-account Google Tasks API v1 MCP — DPAPI/PBKDF2 encrypted OAuth 2.0 PKCE, non-destructive SHA-256 SQLite FTS5 vault, full TaskList/Task/Subtask/Due-Date/Note/Completion/Reminder CRUD with dry-run guardrails, Google Calendar overdue/today sidecar, CLI, and Studio dashboard.",
+  "description": "100% local-first multi-account Google Tasks API v1 MCP - DPAPI/PBKDF2 encrypted OAuth 2.0 PKCE, non-destructive SHA-256 SQLite FTS5 vault, full TaskList/Task/Subtask/Due-Date/Note/Completion/Reminder CRUD with dry-run guardrails, Google Calendar overdue/today sidecar, CLI, and Studio dashboard.",
   "author": {
     "name": "RIAEvangelist (Roshi)",
     "url": "https://github.com/RIAEvangelist"
@@ -11,7 +11,7 @@
   "repository": "https://github.com/RIAEvangelist/roshi-google-tasks-mcp",
   "logo": "assets/logo.png",
   "daemon": {
-    "port": 8827,
+    "port": 8828,
     "hostname": "roshi.tasks.local",
     "health_path": "/api/v1/health",
     "args": [
@@ -20,7 +20,7 @@
       "hosting",
       "serve",
       "--port",
-      "8827"
+      "8828"
     ]
   },
   "suggestedPrompts": [

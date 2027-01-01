@@ -174,7 +174,7 @@ def register_with_server_manager(
         "server_id": SERVICE_ID,
         "name": SERVICE_NAME,
         "blurb": (
-            "100% local-first multi-account Google Tasks API v1 MCP & Studio — SQLite FTS5 vault, "
+            "100% local-first multi-account Google Tasks API v1 MCP & Studio - SQLite FTS5 vault, "
             "subtask hierarchy, due dates & reminders, dry-run safety guardrails, and Google Calendar "
             "overdue/today due-date sidecar."
         ),

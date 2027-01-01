@@ -126,7 +126,7 @@ def test_cli_smoke_and_mcp_server_import(tmp_path: Path, monkeypatch: pytest.Mon
 def test_ecosystem_manifests_and_zero_pii_hygiene() -> None:
     plugin = json.loads((REPO_ROOT / "plugin.json").read_text(encoding="utf-8"))
     assert plugin["name"] == SERVICE_ID
-    assert plugin["daemon"]["port"] == DEFAULT_DASHBOARD_PORT == 8827
+    assert plugin["daemon"]["port"] == DEFAULT_DASHBOARD_PORT == 8828
     assert plugin["daemon"]["hostname"] == "roshi.tasks.local"
 
     mcp_cfg = json.loads((REPO_ROOT / "mcp_config.json").read_text(encoding="utf-8"))
@@ -141,12 +141,19 @@ def test_ecosystem_manifests_and_zero_pii_hygiene() -> None:
         re.compile(r"[A-Za-z0-9._%+-]+@(?:gmail|yahoo|outlook|hotmail|icloud)\.com", re.IGNORECASE),
     ]
     scan_exts = {".py", ".md", ".json", ".html", ".css", ".toml", ".yml"}
+    ignored_dirs = {".git", "__pycache__", ".pytest_cache", "site-packages", "node_modules", "dist", "build"}
     for path in REPO_ROOT.rglob("*"):
-        if any(part in {".git", ".venv", "__pycache__", ".pytest_cache"} for part in path.parts):
+        if any(
+            part in ignored_dirs or part.startswith((".venv", "venv"))
+            for part in path.parts
+        ):
+            continue
+        if any((parent / "pyvenv.cfg").exists() for parent in path.parents if REPO_ROOT in parent.parents or parent == REPO_ROOT):
             continue
         if path.is_file() and path.suffix.lower() in scan_exts:
             if path.name == "test_dashboard_hosting_and_mcp.py":
                 continue
             text = path.read_text(encoding="utf-8", errors="ignore")
+            assert "\u2014" not in text, f"Forbidden em dash (U+2014) found in {path}"
             for pat in forbidden_patterns:
                 assert not pat.search(text), f"Forbidden PII/path pattern {pat.pattern!r} found in {path}"
