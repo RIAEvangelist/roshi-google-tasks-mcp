@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>Privacy &amp; Security — Roshi's Google Tasks MCP</title>
+<title>Privacy &amp; Security - Roshi's Google Tasks MCP</title>
 <link rel="icon" type="image/png" href="assets/logo.png" />
 <link rel="stylesheet" href="styles.css" />
 </head>
@@ -19,6 +19,10 @@
   </div>
 </nav>
 <main class="container">
+  <header class="page-head">
+    <h1>Privacy, Cryptography &amp; Chain of Custody</h1>
+    <p>100% local-first secret encryption, lockable privacy policies, and non-destructive SQLite FTS5 history.</p>
+  </header>
   <section class="card" style="margin-bottom:18px">
     <h2>Cryptographic Secret Isolation</h2>
     <p>OAuth client secrets, access tokens, and refresh tokens are never stored in plaintext or echoed in tool/CLI output. On Windows, secrets are protected with native DPAPI (<code>CryptProtectData</code>); on macOS and Linux, they use PBKDF2-HMAC-SHA256 + authenticated stream encryption with owner-only <code>0600</code> permissions.</p>
